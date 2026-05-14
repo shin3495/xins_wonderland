@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>个人作品｜绘画创作者个人网站</title>
+    <meta name="description" content="绘画创作者个人作品展示，多图列表，可点击放大查看。" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="works">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="回到首页">
+        <img data-logo alt="个人 Logo" />
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="works.html" data-nav-link data-nav-page="works">个人作品</a>
+        <a href="services.html" data-nav-link data-nav-page="services">主营业务</a>
+        <a href="contact.html" data-nav-link data-nav-page="contact">联系方式</a>
+        <a href="fufu.html" data-nav-link data-nav-page="fufu">家咪fufu</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="section works-section page-section">
+        <div class="section-inner">
+          <div class="section-heading">
+            <h1>个人作品</h1>
+          </div>
+          <div class="works-grid" data-works-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" data-lightbox hidden>
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="关闭预览">X</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" data-lightbox-prev aria-label="上一张">
+        &lt;
+      </button>
+      <figure class="lightbox-frame">
+        <img data-lightbox-image alt="" />
+        <figcaption>
+          <strong data-lightbox-title></strong>
+          <span data-lightbox-description></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-arrow lightbox-next" type="button" data-lightbox-next aria-label="下一张">
+        &gt;
+      </button>
+    </div>
+
+    <script src="assets/js/site-content.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
